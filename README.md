@@ -1,8 +1,8 @@
 # YorkU Lab Equipment Reservation
 
-Java desktop app for booking shared lab equipment. I built this for a software design course at York, so a lot of the work went into modeling the domain cleanly instead of bolting features onto a pile of if/else.
+Java desktop app for booking shared lab equipment. I built this for a software design course at York, so a lot of the work went into modeling the domain cleanly.
 
-The problem is pretty standard: different people (students, faculty, researchers, guests, lab staff) need to reserve microscopes, printers, etc., pay different rates, show up on time, and not double-book the same slot. The interesting part is keeping all of that from turning into spaghetti once you add approvals, no-shows, extensions, and admin tools.
+The problem: different people (students, faculty, researchers, guests, lab staff) need to reserve microscopes, printers, etc., pay different rates, show up on time, and not double-book the same slot. The interesting part is keeping all of that from turning into spaghetti once you add approvals, no-shows, extensions, and admin tools.
 
 ## What you can do
 
